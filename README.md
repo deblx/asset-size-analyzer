@@ -1,6 +1,6 @@
 # Asset Size Analyzer
 
-<img width="1920" height="1080" alt="AssetSize-Thumb" src="https://github.com/user-attachments/assets/f180bca1-3760-4c51-9b9f-696ab914108e" />
+<img width="1920" height="1080" alt="04_Asset_Size_Analyzer" src="https://github.com/user-attachments/assets/518865c0-ee51-4004-a501-522f81fe6e39" />
 
 Professional asset size analysis plugin for **Unreal Engine**.
 
